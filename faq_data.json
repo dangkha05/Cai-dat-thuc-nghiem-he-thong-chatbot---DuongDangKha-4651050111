@@ -1,0 +1,638 @@
+[
+  {
+    "id": "ch_chao",
+    "intent": "Chào hỏi, chung",
+    "question_standard": "Xin chào",
+    "questions": [
+      "Xin chào",
+      "Chào bạn",
+      "Chào chatbot",
+      "Hello admin"
+    ],
+    "answer": "Xin chào! Mình là trợ lý ảo của Trường Đại học Mẫu. Bạn cần tra cứu thông tin gì về học phí, tuyển sinh, lịch học, học bổng hay ký túc xá?"
+  },
+  {
+    "id": "ch_camon",
+    "intent": "Chào hỏi, chung",
+    "question_standard": "Cảm ơn bạn nhiều",
+    "questions": [
+      "Cảm ơn bạn nhiều nha",
+      "Cảm ơn chatbot nhé",
+      "Thanks bạn",
+      "Cảm ơn ad"
+    ],
+    "answer": "Rất vui được giúp bạn! Nếu cần thêm thông tin gì khác, bạn cứ thoải mái hỏi tiếp nhé."
+  },
+  {
+    "id": "ch_tambiet",
+    "intent": "Chào hỏi, chung",
+    "question_standard": "Tạm biệt",
+    "questions": [
+      "Tạm biệt nhé",
+      "Bye bye",
+      "Hẹn gặp lại",
+      "Chào tạm biệt ad"
+    ],
+    "answer": "Tạm biệt bạn! Chúc bạn một ngày học tập và làm việc thật hiệu quả!"
+  },
+  {
+    "id": "ch_gioithieu",
+    "intent": "Chào hỏi, chung",
+    "question_standard": "Bạn là ai vậy",
+    "questions": [
+      "Bạn là ai vậy",
+      "Chatbot này có chức năng gì",
+      "Bạn có thể giúp gì cho tôi",
+      "Giới thiệu về bạn"
+    ],
+    "answer": "Mình là trợ lý ảo hỗ trợ sinh viên tra cứu quy chế, học phí, lịch học, đăng ký tín chỉ và các thủ tục hành chính tại trường."
+  },
+  {
+    "id": "hp_muc",
+    "intent": "Học phí",
+    "question_standard": "Học phí một tín chỉ là bao nhiêu",
+    "questions": [
+      "Học phí một tín chỉ là bao nhiêu",
+      "Mỗi tín chỉ bao nhiêu tiền",
+      "Học phí năm học này tính như thế nào",
+      "Giá tiền một tín chỉ"
+    ],
+    "answer": "Học phí năm học 2026-2027 là 420.000 đồng/tín chỉ đối với khối ngành Khoa học xã hội và 520.000 đồng/tín chỉ đối với khối ngành Kỹ thuật - Công nghệ (số liệu minh họa)."
+  },
+  {
+    "id": "hp_hannop",
+    "intent": "Học phí",
+    "question_standard": "Hạn cuối nộp học phí là ngày nào",
+    "questions": [
+      "Hạn cuối nộp học phí là ngày nào",
+      "Khi nào phải đóng học phí học kỳ này",
+      "Thời hạn đóng tiền học là khi nào",
+      "Hạn chót thanh toán học phí"
+    ],
+    "answer": "Hạn nộp học phí là trước ngày 15 của tháng thứ hai kể từ đầu học kỳ; thông báo cụ thể đăng trên cổng thông tin sinh viên."
+  },
+  {
+    "id": "hp_ttoan",
+    "intent": "Học phí",
+    "question_standard": "Đóng học phí bằng cách nào",
+    "questions": [
+      "Đóng học phí bằng cách nào",
+      "Phương thức nộp học phí qua ngân hàng",
+      "Làm sao để thanh toán tiền học trực tuyến",
+      "Chuyển khoản học phí như thế nào"
+    ],
+    "answer": "Sinh viên có thể nộp học phí qua chuyển khoản ngân hàng bằng cú pháp [Mã SV - Họ tên] tới tài khoản nhà trường, hoặc thanh toán trực tiếp qua cổng thanh toán trực tuyến."
+  },
+  {
+    "id": "hp_tre",
+    "intent": "Học phí",
+    "question_standard": "Đóng học phí trễ có bị phạt không",
+    "questions": [
+      "Đóng học phí trễ có bị phạt không",
+      "Nếu nộp học phí muộn thì bị xử lý ra sao",
+      "Quá hạn đóng tiền học thì thế nào",
+      "Trễ hạn học phí có được thi không"
+    ],
+    "answer": "Sinh viên nộp học phí trễ hạn sẽ bị khóa đăng ký học phần cho kỳ tiếp theo và có thể bị đình chỉ thi kết thúc học phần nếu không có đơn xin gia hạn được duyệt."
+  },
+  {
+    "id": "hp_hoan",
+    "intent": "Học phí",
+    "question_standard": "Rút học phần có được hoàn học phí không",
+    "questions": [
+      "Nếu rút học phần thì có được hoàn lại học phí không",
+      "Hủy môn học có được trả lại tiền không",
+      "Chính sách hoàn trả học phí khi rút môn",
+      "Rút môn có được lấy lại tiền học phí không"
+    ],
+    "answer": "Nếu rút học phần trong 2 tuần đầu học kỳ, sinh viên được hoàn 100% học phí hoặc chuyển sang kỳ sau; rút sau tuần thứ 2 sẽ không được hoàn học phí."
+  },
+  {
+    "id": "ts_pt",
+    "intent": "Tuyển sinh",
+    "question_standard": "Trường xét tuyển bằng những phương thức nào",
+    "questions": [
+      "Trường xét tuyển bằng những phương thức nào",
+      "Các hình thức tuyển sinh của trường",
+      "Phương thức xét tuyển đại học",
+      "Cách thức nộp hồ sơ xét tuyển"
+    ],
+    "answer": "Trường áp dụng 4 phương thức xét tuyển: xét điểm thi tốt nghiệp THPT, xét kết quả học bạ THPT, xét điểm thi Đánh giá năng lực và xét tuyển thẳng kết hợp chứng chỉ quốc tế."
+  },
+  {
+    "id": "ts_diem",
+    "intent": "Tuyển sinh",
+    "question_standard": "Điểm chuẩn năm ngoái của trường là bao nhiêu",
+    "questions": [
+      "Điểm chuẩn năm ngoái của trường là bao nhiêu",
+      "Ngành công nghệ thông tin lấy bao nhiêu điểm",
+      "Điểm trúng tuyển các ngành năm vừa rồi",
+      "Mức điểm chuẩn xét tuyển vào trường"
+    ],
+    "answer": "Điểm chuẩn năm ngoái dao động từ 19 đến 26,5 điểm tùy ngành. Ngành Công nghệ thông tin có điểm chuẩn là 25,5 điểm đối với phương thức điểm thi THPT."
+  },
+  {
+    "id": "ts_chitieu",
+    "intent": "Tuyển sinh",
+    "question_standard": "Chỉ tiêu tuyển sinh năm nay là bao nhiêu",
+    "questions": [
+      "Chỉ tiêu tuyển sinh năm nay là bao nhiêu",
+      "Năm nay trường tuyển bao nhiêu sinh viên",
+      "Số lượng chỉ tiêu cho từng ngành",
+      "Chỉ tiêu vào ngành IT"
+    ],
+    "answer": "Tổng chỉ tiêu tuyển sinh toàn trường năm nay là 3.500 sinh viên cho tất cả các ngành đào tạo hệ chính quy."
+  },
+  {
+    "id": "ts_hoso",
+    "intent": "Tuyển sinh",
+    "question_standard": "Hồ sơ nhập học gồm những giấy tờ gì",
+    "questions": [
+      "Hồ sơ nhập học gồm những giấy tờ gì",
+      "Khi trúng tuyển cần nộp giấy tờ gì",
+      "Hồ sơ sinh viên mới trúng tuyển",
+      "Thủ tục nhập học cho tân sinh viên"
+    ],
+    "answer": "Hồ sơ nhập học gồm: Giấy báo trúng tuyển bản gốc, bản sao công chứng bằng THPT hoặc giấy chứng nhận tốt nghiệp tạm thời, học bạ THPT, giấy khai sinh và ảnh thẻ 3x4."
+  },
+  {
+    "id": "nd_ds",
+    "intent": "Ngành đào tạo",
+    "question_standard": "Trường có những ngành đào tạo nào",
+    "questions": [
+      "Trường có những ngành đào tạo nào",
+      "Danh sách các khoa và ngành của trường",
+      "Trường đại học đào tạo ngành gì",
+      "Các chương trình đào tạo hiện có"
+    ],
+    "answer": "Trường đào tạo đa ngành với các khối chính: Công nghệ thông tin, Kỹ thuật điện tử, Quản trị kinh doanh, Tài chính ngân hàng, Sư phạm, Ngôn ngữ Anh và Du lịch."
+  },
+  {
+    "id": "nd_cntt",
+    "intent": "Ngành đào tạo",
+    "question_standard": "Ngành công nghệ thông tin học những gì",
+    "questions": [
+      "Chương trình đào tạo ngành CNTT gồm các môn nào",
+      "Ngành công nghệ thông tin học những gì",
+      "Chương trình khung ngành khoa học máy tính",
+      "Môn học chuyên ngành CNTT"
+    ],
+    "answer": "Chương trình ngành CNTT gồm 135 tín chỉ, bao gồm các khối kiến thức: Lập trình cơ sở, Cấu trúc dữ liệu và giải thuật, Cơ sở dữ liệu, Trí tuệ nhân tạo, Mạng máy tính và Phát triển phần mềm."
+  },
+  {
+    "id": "nd_thoigian",
+    "intent": "Ngành đào tạo",
+    "question_standard": "Học đại học mất bao nhiêu năm",
+    "questions": [
+      "Học đại học mất bao nhiêu năm",
+      "Thời gian đào tạo chuẩn là mấy năm",
+      "Học mấy năm thì được ra trường",
+      "Thời gian học của khối kỹ thuật"
+    ],
+    "answer": "Thời gian đào tạo tiêu chuẩn là 4 năm đối với khối Cử nhân (Khoa học xã hội, Kinh tế) và 4,5 năm đối với khối Kỹ sư (Kỹ thuật - Công nghệ)."
+  },
+  {
+    "id": "hb_loai",
+    "intent": "Học bổng",
+    "question_standard": "Trường có những loại học bổng nào",
+    "questions": [
+      "Trường có những loại học bổng nào",
+      "Các chính sách học bổng cho sinh viên",
+      "Có những học bổng gì để xin",
+      "Học bổng của trường gồm những loại nào"
+    ],
+    "answer": "Trường có 3 loại học bổng chính: Học bổng khuyến khích học tập (loại Xuất sắc, Giỏi, Khá), Học bổng trợ cấp khó khăn và Học bổng tài trợ từ doanh nghiệp đối tác."
+  },
+  {
+    "id": "hb_dk",
+    "intent": "Học bổng",
+    "question_standard": "Điều kiện để nhận học bổng là gì",
+    "questions": [
+      "Điều kiện để nhận học bổng là gì",
+      "Điểm GPA bao nhiêu thì được học bổng",
+      "Tiêu chuẩn xét học bổng khuyến khích",
+      "Cần điểm rèn luyện bao nhiêu để được học bổng"
+    ],
+    "answer": "Điều kiện xét học bổng khuyến khích học tập: GPA học kỳ từ 3.2 trở lên (thang điểm 4), điểm rèn luyện đạt từ loại Tốt (80 điểm) trở lên và không có học phần nào bị thi lại."
+  },
+  {
+    "id": "hb_nop",
+    "intent": "Học bổng",
+    "question_standard": "Khi nào nộp hồ sơ xét học bổng",
+    "questions": [
+      "Khi nào nộp hồ sơ xét học bổng",
+      "Hạn chót nộp hồ sơ học bổng",
+      "Thời gian nộp hồ sơ xin học bổng doanh nghiệp",
+      "Lịch xét học bổng kỳ này"
+    ],
+    "answer": "Học bổng khuyến khích học tập được xét tự động dựa trên kết quả kỳ trước. Với học bổng doanh nghiệp, hồ sơ nộp vào tháng 10 và tháng 3 hằng năm."
+  },
+  {
+    "id": "dk_lich",
+    "intent": "Đăng ký học phần",
+    "question_standard": "Khi nào đăng ký học phần",
+    "questions": [
+      "Khi nào đăng ký học phần",
+      "Lịch đăng ký tín chỉ kỳ này là khi nào",
+      "Thời gian mở cổng đăng ký môn học",
+      "Bao giờ được đăng ký học phần"
+    ],
+    "answer": "Đăng ký học phần diễn ra trực tuyến trong 2 tuần trước khi học kỳ bắt đầu; lịch cụ thể theo từng khóa được thông báo trên cổng thông tin sinh viên."
+  },
+  {
+    "id": "dk_tinchi",
+    "intent": "Đăng ký học phần",
+    "question_standard": "Số tín chỉ tối thiểu và tối đa một kỳ",
+    "questions": [
+      "Số tín chỉ tối thiểu phải học một kỳ",
+      "Mỗi kỳ đăng ký tối đa bao nhiêu tín chỉ",
+      "Quy định số tín chỉ đăng ký mỗi học kỳ",
+      "Được đăng ký ít nhất bao nhiêu tín chỉ"
+    ],
+    "answer": "Mỗi học kỳ chính sinh viên phải đăng ký tối thiểu 14 tín chỉ và tối đa 24 tín chỉ; đối với học kỳ hè tối đa là 8 tín chỉ."
+  },
+  {
+    "id": "dk_rut",
+    "intent": "Đăng ký học phần",
+    "question_standard": "Muốn rút môn học thì làm thế nào",
+    "questions": [
+      "Muốn rút môn học thì làm thế nào",
+      "Thủ tục xin rút bớt học phần",
+      "Cách hủy môn học đã đăng ký",
+      "Làm đơn rút môn ở đâu"
+    ],
+    "answer": "Sinh viên nộp đơn xin rút môn trực tuyến trên cổng đào tạo trong 3 tuần đầu tiên của học kỳ chính; môn được rút sẽ ghi điểm W và không tính vào GPA."
+  },
+  {
+    "id": "dk_hoclai",
+    "intent": "Đăng ký học phần",
+    "question_standard": "Rớt môn thì đăng ký học lại ở đâu",
+    "questions": [
+      "Rớt môn thì đăng ký học lại ở đâu",
+      "Cách đăng ký học lại môn bị trượt",
+      "Đăng ký học cải thiện điểm như thế nào",
+      "Thủ tục học lại tín chỉ"
+    ],
+    "answer": "Sinh viên đăng ký học lại hoặc học cải thiện điểm trực tiếp trên hệ thống đăng ký học phần vào các đợt mở lớp học lại hoặc học kỳ hè."
+  },
+  {
+    "id": "lh_tkb",
+    "intent": "Lịch học - thi",
+    "question_standard": "Xem thời khóa biểu ở đâu",
+    "questions": [
+      "Xem thời khóa biểu ở đâu",
+      "Cách tra cứu lịch học các môn",
+      "Thời khóa biểu cá nhân xem ở trang nào",
+      "Lịch học tuần này xem ở đâu"
+    ],
+    "answer": "Sinh viên đăng nhập cổng thông tin portal.daihocmau.edu.vn và chọn mục 'Thời khóa biểu' để xem lịch học cá nhân và phòng học chi tiết."
+  },
+  {
+    "id": "lh_lichthi",
+    "intent": "Lịch học - thi",
+    "question_standard": "Xem lịch thi học kỳ ở đâu",
+    "questions": [
+      "Xem lịch thi học kỳ ở đâu",
+      "Khi nào có lịch thi kết thúc học phần",
+      "Tra cứu lịch thi của mình ở đâu",
+      "Lịch thi kỳ này công bố chưa"
+    ],
+    "answer": "Lịch thi học kỳ được công bố trước kỳ thi 2 tuần tại mục 'Lịch thi' trên cổng sinh viên; sinh viên cần kiểm tra kỹ số báo danh và phòng thi."
+  },
+  {
+    "id": "lh_tiet",
+    "intent": "Lịch học - thi",
+    "question_standard": "Tiết 1 bắt đầu lúc mấy giờ",
+    "questions": [
+      "Tiết 1 bắt đầu lúc mấy giờ",
+      "Khung giờ các tiết học trong ngày",
+      "Thời gian bắt đầu và kết thúc các ca học",
+      "Mấy giờ bắt đầu ca học buổi sáng"
+    ],
+    "answer": "Ca sáng bắt đầu từ Tiết 1 lúc 07h00 đến 11h30 (5 tiết); ca chiều bắt đầu từ Tiết 6 lúc 13h00 đến 17h30 (5 tiết)."
+  },
+  {
+    "id": "qc_gpa",
+    "intent": "Quy chế - điểm",
+    "question_standard": "Cách tính điểm trung bình tích lũy",
+    "questions": [
+      "Cách tính điểm trung bình tích lũy",
+      "Công thức tính GPA theo thang điểm 4",
+      "Cách quy đổi điểm chữ sang thang 4",
+      "Tính điểm trung bình học kỳ như thế nào"
+    ],
+    "answer": "Điểm GPA tính bằng tổng của (điểm quy đổi thang 4 của môn × số tín chỉ môn đó) chia cho tổng số tín chỉ tích lũy. Điểm A=4.0, B=3.0, C=2.0, D=1.0, F=0."
+  },
+  {
+    "id": "qc_thilai",
+    "intent": "Quy chế - điểm",
+    "question_standard": "Thi rớt thì có được thi lại không",
+    "questions": [
+      "Điều kiện để thi lại",
+      "Thi rớt thì có được thi lại không",
+      "Điểm bao nhiêu thì bị trượt môn",
+      "Quy định về việc thi lại học phần"
+    ],
+    "answer": "Môn học có điểm tổng kết dưới 4.0 (thang 10) bị tính điểm F (không đạt). Sinh viên không có kỳ thi lại mà phải đăng ký học lại học phần đó."
+  },
+  {
+    "id": "qc_canhbao",
+    "intent": "Quy chế - điểm",
+    "question_standard": "Bị cảnh báo học vụ khi nào",
+    "questions": [
+      "Bị cảnh báo học vụ khi nào",
+      "Quy định về cảnh cáo học tập",
+      "Điểm GPA bao nhiêu thì bị cảnh cáo",
+      "Bao nhiêu lần cảnh báo thì bị buộc thôi học"
+    ],
+    "answer": "Sinh viên bị cảnh báo học tập nếu GPA học kỳ dưới 1.20 (kỳ 1) hoặc dưới 1.40 (kỳ 2 trở đi). Bị cảnh báo 3 lần liên tiếp sẽ bị buộc thôi học."
+  },
+  {
+    "id": "gt_xacnhan",
+    "intent": "Giấy tờ",
+    "question_standard": "Xin giấy xác nhận sinh viên ở đâu",
+    "questions": [
+      "Xin giấy xác nhận sinh viên ở đâu",
+      "Làm thế nào để xin giấy chứng nhận đang học",
+      "Thủ tục cấp giấy xác nhận sinh viên",
+      "Xin giấy chứng nhận sinh viên tạm hoãn nghĩa vụ quân sự"
+    ],
+    "answer": "Sinh viên đăng ký cấp giấy xác nhận trực tuyến trên cổng sinh viên, sau 2 ngày làm việc đến nhận tại phòng Công tác sinh viên (nhà A1, tầng 1)."
+  },
+  {
+    "id": "gt_bangdiem",
+    "intent": "Giấy tờ",
+    "question_standard": "Xin cấp bảng điểm học tập ở đâu",
+    "questions": [
+      "Lấy bảng điểm tiếng Anh như thế nào",
+      "Xin cấp bảng điểm học tập ở đâu",
+      "Thủ tục cấp bảng điểm chính thức",
+      "In bảng điểm tạm thời"
+    ],
+    "answer": "Sinh viên nộp phiếu yêu cầu cấp bảng điểm tại phòng Đào tạo (nhà A1, phòng 102). Thời gian xử lý là 3 ngày làm việc; bảng điểm song ngữ phụ thu 30.000 đ/bản."
+  },
+  {
+    "id": "gt_vayvon",
+    "intent": "Giấy tờ",
+    "question_standard": "Làm giấy xác nhận để vay vốn sinh viên",
+    "questions": [
+      "Làm giấy xác nhận để vay vốn sinh viên",
+      "Thủ tục xin giấy vay vốn ngân hàng chính sách",
+      "Giấy vay vốn sinh viên xin ở phòng ban nào",
+      "Mẫu giấy vay vốn ngân hàng cho sinh viên"
+    ],
+    "answer": "Sinh viên tải mẫu giấy đề nghị vay vốn từ website phòng Công tác sinh viên, điền đầy đủ thông tin và mang đến phòng CTSV để ký đóng dấu xác nhận."
+  },
+  {
+    "id": "tn_dk",
+    "intent": "Tốt nghiệp",
+    "question_standard": "Điều kiện để tốt nghiệp là gì",
+    "questions": [
+      "Điều kiện để tốt nghiệp là gì",
+      "Tiêu chuẩn được xét tốt nghiệp đại học",
+      "Cần những điều kiện gì để nhận bằng tốt nghiệp",
+      "Quy định xét tốt nghiệp ra trường"
+    ],
+    "answer": "Điều kiện tốt nghiệp: tích lũy đủ số tín chỉ của chương trình, GPA tích lũy đạt từ 2.0 trở lên, có chứng chỉ tiếng Anh chuẩn đầu ra (B1/TOEIC 500) và chứng chỉ Tin học cơ bản."
+  },
+  {
+    "id": "tn_dacn",
+    "intent": "Tốt nghiệp",
+    "question_standard": "Khóa luận tốt nghiệp đăng ký khi nào",
+    "questions": [
+      "Khóa luận tốt nghiệp đăng ký khi nào",
+      "Làm đồ án tốt nghiệp thế nào",
+      "Điều kiện được làm khóa luận tốt nghiệp",
+      "Đăng ký làm đồ án ra trường"
+    ],
+    "answer": "Sinh viên có GPA tích lũy từ 2.8 trở lên và hoàn thành tối thiểu 85% số tín chỉ của chương trình được phép đăng ký làm khóa luận hoặc đồ án tốt nghiệp."
+  },
+  {
+    "id": "tt_dk",
+    "intent": "Thực tập - việc làm",
+    "question_standard": "Đăng ký thực tập như thế nào",
+    "questions": [
+      "Đăng ký thực tập như thế nào",
+      "Quy trình xin đi thực tập doanh nghiệp",
+      "Hồ sơ đăng ký thực tập tốt nghiệp",
+      "Khi nào được đi thực tập tốt nghiệp"
+    ],
+    "answer": "Sinh viên đăng ký thực tập tốt nghiệp vào học kỳ 7 (năm thứ 4), nộp giấy tiếp nhận thực tập của công ty cho văn phòng khoa trước kỳ thực tập 2 tuần."
+  },
+  {
+    "id": "tt_doitac",
+    "intent": "Thực tập - việc làm",
+    "question_standard": "Danh sách doanh nghiệp đối tác",
+    "questions": [
+      "Danh sách doanh nghiệp đối tác",
+      "Trường liên kết với những công ty nào để thực tập",
+      "Khoa có giới thiệu chỗ thực tập không",
+      "Các công ty hợp tác tuyển dụng với trường"
+    ],
+    "answer": "Khoa hợp tác với hơn 50 doanh nghiệp công nghệ và kinh tế lớn (FPT, Viettel, VNPT, Momo, BIDV...). Danh sách cập nhật tại mục 'Hợp tác doanh nghiệp' trên website khoa."
+  },
+  {
+    "id": "tt_tuvan",
+    "intent": "Thực tập - việc làm",
+    "question_standard": "Có hỗ trợ tư vấn viết CV và việc làm không",
+    "questions": [
+      "Có tư vấn viết CV không",
+      "Trường có hỗ trợ định hướng nghề nghiệp không",
+      "Tư vấn phỏng vấn xin việc ở đâu",
+      "Trung tâm hỗ trợ việc làm cho sinh viên"
+    ],
+    "answer": "Trung tâm Hỗ trợ sinh viên và Quan hệ doanh nghiệp tổ chức các buổi workshop sửa CV, phỏng vấn thử và ngày hội việc làm (Job Fair) định kỳ vào tháng 4 và tháng 11."
+  },
+  {
+    "id": "kx_dk",
+    "intent": "Ký túc xá",
+    "question_standard": "Đăng ký ở ký túc xá như thế nào",
+    "questions": [
+      "Đăng ký ở ký túc xá như thế nào",
+      "Thủ tục xin vào ở KTX",
+      "Cách đăng ký phòng ký túc xá",
+      "Đăng ký ktx ở đâu"
+    ],
+    "answer": "Tân sinh viên đăng ký KTX đồng thời khi làm thủ tục nhập học trực tuyến. Sinh viên khóa cũ nộp đơn trực tiếp tại Ban quản lý KTX vào cuối mỗi học kỳ."
+  },
+  {
+    "id": "kx_gia",
+    "intent": "Ký túc xá",
+    "question_standard": "Giá phòng ký túc xá bao nhiêu một tháng",
+    "questions": [
+      "Ở KTX phải trả bao nhiêu tiền",
+      "Giá phòng ký túc xá bao nhiêu một tháng",
+      "Chi phí tiền phòng ký túc xá",
+      "Tiền ở ktx một kỳ là bao nhiêu"
+    ],
+    "answer": "Giá phòng ký túc xá từ 250.000 đến 450.000 đồng/người/tháng tùy loại phòng 8, 6 hoặc 4 người; chưa gồm tiền điện nước (số liệu minh họa)."
+  },
+  {
+    "id": "kx_noiquy",
+    "intent": "Ký túc xá",
+    "question_standard": "Ký túc xá đóng cửa lúc mấy giờ",
+    "questions": [
+      "Ký túc xá đóng cửa lúc mấy giờ",
+      "Giờ mở cửa và đóng cổng của ký túc xá",
+      "Quy định giờ giấc ra vào KTX",
+      "Ktx mấy giờ đóng cửa ban đêm"
+    ],
+    "answer": "Cổng Ký túc xá mở cửa từ 05h30 sáng và đóng cổng lúc 22h30 hằng ngày. Sinh viên về muộn vì lý do học tập phải có giấy xác nhận từ khoa."
+  },
+  {
+    "id": "kx_chuyen",
+    "intent": "Ký túc xá",
+    "question_standard": "Muốn chuyển phòng KTX thì làm sao",
+    "questions": [
+      "Muốn chuyển phòng KTX thì làm sao",
+      "Thủ tục đổi phòng ký túc xá",
+      "Đổi sang phòng 4 người ktx như thế nào",
+      "Đơn xin chuyển phòng ở ktx"
+    ],
+    "answer": "Sinh viên viết đơn xin chuyển phòng, nêu rõ lý do và nộp cho Ban Quản lý KTX trong tuần đầu tiên của mỗi học kỳ để được xem xét sắp xếp."
+  },
+  {
+    "id": "tv_gio",
+    "intent": "Thư viện",
+    "question_standard": "Thư viện mở cửa lúc mấy giờ",
+    "questions": [
+      "Thư viện mở cửa lúc mấy giờ",
+      "Thời gian phục vụ của thư viện trường",
+      "Mấy giờ thư viện mở cửa và đóng cửa",
+      "Thư viện có mở cửa ngày thứ bảy chủ nhật không"
+    ],
+    "answer": "Thư viện mở cửa từ 07h30 đến 21h00 các ngày từ Thứ Hai đến Thứ Sáu, và từ 08h00 đến 17h00 ngày Thứ Bảy; Chủ Nhật đóng cửa."
+  },
+  {
+    "id": "tv_muon",
+    "intent": "Thư viện",
+    "question_standard": "Mượn sách được tối đa bao nhiêu quyển",
+    "questions": [
+      "Mượn giáo trình trong bao lâu",
+      "Mượn sách được tối đa bao nhiêu quyển",
+      "Thời gian mượn sách thư viện là mấy tuần",
+      "Quy định số lượng sách được mượn về nhà"
+    ],
+    "answer": "Mỗi sinh viên được mượn tối đa 5 cuốn sách giáo trình về nhà trong thời hạn 30 ngày, có thể gia hạn trực tuyến thêm 1 lần (15 ngày) nếu không có ai đặt trước."
+  },
+  {
+    "id": "tv_the",
+    "intent": "Thư viện",
+    "question_standard": "Làm thẻ thư viện ở đâu",
+    "questions": [
+      "Làm thẻ thư viện ở đâu",
+      "Thẻ sinh viên có dùng làm thẻ thư viện được không",
+      "Cách kích hoạt tài khoản thư viện điện tử",
+      "Làm sao để vào thư viện đọc sách"
+    ],
+    "answer": "Thẻ sinh viên tích hợp sẵn chức năng thẻ thư viện. Sinh viên chỉ cần quét mã vạch thẻ sinh viên tại cổng kiểm soát để vào thư viện và mượn sách."
+  },
+  {
+    "id": "tv_phat",
+    "intent": "Thư viện",
+    "question_standard": "Trả sách trễ bị phạt bao nhiêu",
+    "questions": [
+      "Trả sách trễ bị phạt bao nhiêu",
+      "Mức phạt quá hạn mượn sách thư viện",
+      "Phạt tiền trễ hạn trả sách thế nào",
+      "Trả sách quá hạn có bị khóa thẻ không"
+    ],
+    "answer": "Phí phạt quá hạn mượn sách là 2.000 đồng/cuốn/ngày. Quá hạn trên 30 ngày sẽ bị tạm khóa quyền mượn sách cho đến khi nộp phạt và hoàn trả tài liệu."
+  },
+  {
+    "id": "cl_ds",
+    "intent": "Câu lạc bộ",
+    "question_standard": "Trường có những câu lạc bộ nào",
+    "questions": [
+      "Trường có những câu lạc bộ nào",
+      "Danh sách các CLB của trường",
+      "Các câu lạc bộ sinh viên hiện có",
+      "Trường có clb tiếng Anh không"
+    ],
+    "answer": "Trường có hơn 30 câu lạc bộ trực thuộc Đoàn - Hội, bao gồm: CLB Tin học, CLB Tiếng Anh, CLB Âm nhạc, CLB Kỹ năng mềm, CLB Tình nguyện và CLB Thể thao."
+  },
+  {
+    "id": "cl_thamgia",
+    "intent": "Câu lạc bộ",
+    "question_standard": "Làm sao để tham gia câu lạc bộ",
+    "questions": [
+      "Làm sao tham gia câu lạc bộ",
+      "Đăng ký vào CLB ở đâu",
+      "Thời gian tuyển thành viên của các câu lạc bộ",
+      "Cách thức ứng tuyển vào câu lạc bộ"
+    ],
+    "answer": "Các CLB tổ chức tuyển thành viên mới vào đầu học kỳ 1 (tháng 9-10) tại Ngày hội Câu lạc bộ (Club Day). Bạn có thể theo dõi fanpage Đoàn trường để đăng ký."
+  },
+  {
+    "id": "tk_matkhau",
+    "intent": "Tài khoản hệ thống",
+    "question_standard": "Quên mật khẩu cổng sinh viên thì làm sao",
+    "questions": [
+      "Quên mật khẩu cổng sinh viên thì làm sao",
+      "Lấy lại mật khẩu portal như thế nào",
+      "Quên pass tài khoản trường thì đổi ở đâu",
+      "Cách khôi phục mật khẩu sinh viên"
+    ],
+    "answer": "Sinh viên quên mật khẩu cổng thông tin chọn 'Quên mật khẩu' ở trang đăng nhập để nhận mã qua email cá nhân, hoặc đến Trung tâm CNTT (nhà C, phòng 201) mang theo thẻ sinh viên để cấp lại."
+  },
+  {
+    "id": "tk_email",
+    "intent": "Tài khoản hệ thống",
+    "question_standard": "Tài khoản email trường là gì",
+    "questions": [
+      "Tài khoản email trường là gì",
+      "Email sinh viên được cấp như thế nào",
+      "Cú pháp hòm thư điện tử của sinh viên",
+      "Cách đăng nhập email trường cấp"
+    ],
+    "answer": "Mỗi sinh viên được cấp tài khoản Google Workspace có dạng [ma_sinh_vien]@daihocmau.edu.vn ngay sau khi nhập học. Mật khẩu mặc định là số CCCD."
+  },
+  {
+    "id": "tk_wifi",
+    "intent": "Tài khoản hệ thống",
+    "question_standard": "Mật khẩu wifi trường là gì",
+    "questions": [
+      "Mật khẩu wifi trường là gì",
+      "Cách kết nối mạng không dây của trường",
+      "Tài khoản wifi sinh viên là gì",
+      "Làm sao bắt wifi trong khuôn viên trường"
+    ],
+    "answer": "Mạng Wi-Fi phủ sóng toàn trường là 'SV-DaiHocMau'. Sinh viên chọn mạng và đăng nhập bằng tài khoản và mật khẩu của cổng thông tin sinh viên."
+  },
+  {
+    "id": "lc_diachi",
+    "intent": "Liên hệ",
+    "question_standard": "Địa chỉ của trường ở đâu",
+    "questions": [
+      "Địa chỉ của trường ở đâu",
+      "Trường nằm ở đường nào",
+      "Vị trí cơ sở chính của trường",
+      "Cho em xin địa chỉ trường"
+    ],
+    "answer": "Cơ sở chính của Trường đặt tại: Số 170 Đường An Dương Vương, TP. Quy Nhơn, Tỉnh Bình Định. Hotline tuyển sinh: 0256.3846.888."
+  },
+  {
+    "id": "lc_daotao",
+    "intent": "Liên hệ",
+    "question_standard": "Cho em xin thông tin liên hệ phòng đào tạo",
+    "questions": [
+      "Cho em xin email phòng đào tạo",
+      "Số điện thoại phòng đào tạo là gì",
+      "Liên hệ phòng đào tạo qua kênh nào",
+      "Số hotline phòng quản lý đào tạo"
+    ],
+    "answer": "Phòng Quản lý Đào tạo: Phòng 102, Nhà A1. Điện thoại: (0256) 3846 123. Email: phongdaotao@daihocmau.edu.vn. Giờ làm việc: 07h30 - 17h00 (T2 - T6)."
+  },
+  {
+    "id": "lc_gio",
+    "intent": "Liên hệ",
+    "question_standard": "Giờ làm việc của các phòng ban",
+    "questions": [
+      "Giờ làm việc của các phòng ban",
+      "Thời gian tiếp sinh viên của phòng hành chính",
+      "Phòng ban làm việc từ mấy giờ",
+      "Phòng đào tạo có làm việc thứ 7 không"
+    ],
+    "answer": "Các phòng ban làm việc từ Thứ Hai đến Thứ Sáu: Buổi sáng từ 07h30 đến 11h30; Buổi chiều từ 13h30 đến 17h00. Thứ Bảy và Chủ Nhật nghỉ."
+  }
+]
